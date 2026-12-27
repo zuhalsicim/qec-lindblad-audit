@@ -2,6 +2,8 @@
 
 Numerical positivity, Hermiticity, and trace audit for open-system Rydberg-chain Lindblad master equations paired with neutral-atom erasure-aware and Z-biased cat-qubit QEC decoding benchmarks on CPU and `NVIDIA RTX PRO 6000 Blackwell` (`sm_120`).
 
+Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
+
 ![Rydberg Lindblad positivity breakdown and neutral-atom erasure QEC](docs/qec_lindblad_summary.svg)
 
 ## 1. Open-System 6-Qubit Rydberg Lindblad Master Equation (`Blackwell sm_120`)
