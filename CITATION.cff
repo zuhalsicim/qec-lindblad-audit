@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "qec-lindblad-audit"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Karadavut
+    given-names: Zuhal
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+repository-code: "https://github.com/zuhalsicim/qec-lindblad-audit"
+license: Apache-2.0
+abstract: "Numerical positivity, Hermiticity, and trace audit for Rydberg Lindblad master equations paired with neutral-atom erasure QEC."
