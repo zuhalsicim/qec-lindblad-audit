@@ -1,5 +1,12 @@
 # qec-lindblad-audit
 
+<p>
+  <a href="https://github.com/zuhalsicim/qec-lindblad-audit/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/qec-lindblad-audit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/zuhalsicim/qec-lindblad-audit"><img src="https://codecov.io/gh/zuhalsicim/qec-lindblad-audit/graph/badge.svg" alt="Codecov"></a>
+  <a href="https://codespaces.new/zuhalsicim/qec-lindblad-audit"><img src="https://img.shields.io/badge/Open_in-GitHub_Codespaces-black?logo=github" alt="Open in GitHub Codespaces"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache-2.0"></a>
+</p>
+
 Numerical positivity, Hermiticity, and trace audit for open-system Rydberg-chain Lindblad master equations paired with neutral-atom erasure-aware and Z-biased cat-qubit QEC decoding benchmarks on CPU and `NVIDIA RTX PRO 6000 Blackwell` (`sm_120`).
 
 Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
